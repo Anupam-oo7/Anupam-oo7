@@ -47,7 +47,7 @@ Outside of programming, I'm interested in videography and editing.
 
 #### Links
 
-- [LinkedIn](https://www.linkedin.com/in/anupam-anand-oo7/)
+- [LinkedIn](https://www.linkedin.com/in/anupam-oo7/)
 - [Email](mailto:anupam.wrk@gmail.com)
 
 <!--
