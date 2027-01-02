@@ -33,7 +33,7 @@ Outside of programming, I'm interested in videography and editing.
 ![GitHub activity for Anupam-oo7](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anupam-oo7&theme=github_dark)
 ![Top languages by repository count](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anupam-oo7&theme=github_dark)
 
-<details>
+<details open>
 <summary>Contribution Activity</summary>
 
 <p align="center">
