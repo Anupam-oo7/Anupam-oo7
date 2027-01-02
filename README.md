@@ -33,16 +33,13 @@ Outside of programming, I'm interested in videography and editing.
 ![GitHub activity for Anupam-oo7](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anupam-oo7&theme=github_dark)
 ![Top languages by repository count](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anupam-oo7&theme=github_dark)
 
-<details open>
-<summary>Contribution Activity</summary>
+#### Contribution Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Anupam-oo7&amp;theme=github-dark-blue&amp;hide_border=true" alt="Total contributions, current streak and longest streak">
 </p>
 
 ![3D calendar of daily GitHub contributions over the past year](https://raw.githubusercontent.com/Anupam-oo7/Anupam-oo7/activity/calendar.svg)
-
-</details>
 
 #### Links
 
