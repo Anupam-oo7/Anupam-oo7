@@ -12,11 +12,26 @@ Outside of programming, I'm interested in videography and editing.
 - **FruitFly** — Exploring biologically inspired navigation and neural activity in Drosophila.
 - **Portfolio** — A personal space for my projects, technical writing and creative work.
 
+#### My Tech Stack
+
+**Languages**
+
+![C, C++, Python, Java, and JavaScript](https://skillicons.dev/icons?i=c,cpp,python,java,js&theme=dark)
+
+**AI & Development**
+
+![PyTorch, Node.js, HTML, and CSS](https://skillicons.dev/icons?i=pytorch,nodejs,html,css&theme=dark)
+
 #### Selected Work
 
 - [Government Procurement Auditing](https://github.com/Anupam-oo7/Mhash_2026) — Anomaly detection and network analysis for public procurement.
 - [Honey Encryption Research](https://github.com/Anupam-oo7/honey_research) — Experimental cryptography research and interactive visualization.
 - [Campus Skill Swap](https://github.com/Anupam-oo7/skill_swap) — A peer-to-peer platform for exchanging skills.
+
+#### GitHub Stats
+
+![GitHub activity for Anupam-oo7](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anupam-oo7&theme=github_dark)
+![Top languages by repository count](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anupam-oo7&theme=github_dark)
 
 #### Links
 
